@@ -1,0 +1,25 @@
+condition_type,condition_value,strain,optical_density
+Ethanol,1,Strain A,0.45
+Ethanol,2,Strain A,0.62
+Ethanol,5,Strain A,0.38
+Ethanol,10,Strain A,0.05
+Glucose,10,Strain A,0.42
+Glucose,20,Strain A,0.70
+Glucose,25,Strain A,0.55
+Glucose,30,Strain A,0.33
+Temperature,25,Strain A,0.50
+Temperature,30,Strain A,0.82
+Temperature,34,Strain A,0.47
+Temperature,37,Strain A,0.03
+Ethanol,1,Strain B,0.43
+Ethanol,2,Strain B,0.60
+Ethanol,5,Strain B,0.36
+Ethanol,10,Strain B,0.04
+Glucose,10,Strain B,0.40
+Glucose,20,Strain B,0.68
+Glucose,25,Strain B,0.53
+Glucose,30,Strain B,0.31
+Temperature,25,Strain B,0.48
+Temperature,30,Strain B,0.80
+Temperature,34,Strain B,0.45
+Temperature,37,Strain B,0.02
